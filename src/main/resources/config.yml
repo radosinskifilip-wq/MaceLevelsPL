@@ -1,0 +1,8 @@
+prefix: "^&8[^&6MaceLevels^&8] "
+wiadomosci:
+  start: "^&eOtrzymales swojego pierwszego Mace'a na ^&6Poziomie 1^&e!"
+  awans: "^&aAWANS! ^&eTwoj Mace osiagnal ^&6Poziom {poziom}/10^&e!"
+  god-mace-broadcast: "^&6^&lUWAGA! ^&eGracz ^&c{gracz} ^&ezdobyl ^&4^&l★ GOD MACE ★ ^&7(Poziom 10)^&e!"
+  maksymalny: "^&bMasz juz maksymalny poziom ^&4^&lGOD MACE^&b!"
+  blokada-wyrzucania: "^&cNie mozesz wyrzucic swojej glownej broni!"
+  blokada-schowka: "^&cNie mozesz schowac swojego Mace'a do skrzyni!"

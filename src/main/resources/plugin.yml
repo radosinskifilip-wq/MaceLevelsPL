@@ -1,0 +1,9 @@
+name: MaceLevelsPL
+version: 1.0
+main: pl.twojanazwa.macelevels.MaceLevelsPL
+api-version: '1.21'
+description: Polski plugin na 10 poziomow Mace z GOD MACE na 10 poziomie.
+commands:
+  mace:
+    description: Zarzadzanie poziomami Mace
+    usage: /mace [info|ustaw|reload]
